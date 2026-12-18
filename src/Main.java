@@ -26,7 +26,7 @@ public class Main {
     public void run() {
         int n = 10;
         while (n != 0) {
-            n = readInt("Введите номер задачи (1-2), 0-выход:  ");
+            n = readInt("Введите номер задачи (1-3), 0-выход:  ");
             switch (n) {
 
                 case 1:
@@ -50,6 +50,10 @@ public class Main {
                     System.out.println(baseBox.take());
                     break;
                 }
+                case 3:
+                    System.out.println("Задание 3. Обобщенные методы");
+                    Task3Examples.run();
+                    break;
             }
         }
     }
